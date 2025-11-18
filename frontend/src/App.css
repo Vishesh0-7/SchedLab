@@ -1,0 +1,21 @@
+/* Additional custom styles if needed */
+.table-container {
+  overflow-x: auto;
+}
+
+.gantt-chart {
+  min-height: 200px;
+  border: 2px dashed #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loading-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
